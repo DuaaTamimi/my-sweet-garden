@@ -1,0 +1,80 @@
+html, body{
+    width: 100vw;
+    height: 100vh;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+}
+
+
+.navLeft{
+    width: 20vw;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    padding-top: 10px;
+}
+.imgLogo{
+    width: 7vw;
+    height: 11vh;
+}
+#myLogo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+hr{
+    width: 100%;
+    height: 0.3px;
+    background-color: rgb(204, 202, 198);
+}
+.navHeader{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    width: 80%;
+    font-weight: 200;
+    color:rgb(110, 107, 107);
+    padding-bottom: 1px;
+}
+.navSection{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 3px;
+}
+.navList{
+    list-style: none;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 0px;
+    padding-top: 2px;
+    margin-top: 0px;
+}
+.navList li{
+    padding-top: 3px;
+    padding-bottom: 2px;
+
+}
+.navList li a{
+    text-decoration: none;
+    color: rgb(46, 73, 74);
+    
+}
+.verticalLine{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 1px;
+    margin: 0px;
+}
+main{
+    height: 100vh;
+    width: 80vw;
+    margin: 0px;
+}
